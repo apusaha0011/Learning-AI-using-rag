@@ -1,0 +1,32 @@
+Subject: Mathematical Methods
+
+Unit 1: Algebra and Functions
+    Topic 1: Linear Equations
+        - Solve equations of the form ax + b = c
+        - Applications in finance and measurement
+    Topic 2: Quadratic Equations
+        - Factorization and roots
+        - Graphs and vertex form
+
+Unit 2: Calculus
+    Topic 1: Introduction to Limits
+        - Concept of a limit
+        - Evaluating limits
+    Topic 2: Differentiation
+        - Rules of differentiation
+        - Applications to rates of change
+
+Unit 3: Probability and Statistics
+    Topic 1: Probability Basics
+        - Events and outcomes
+        - Calculating probabilities
+    Topic 2: Descriptive Statistics
+        - Mean, median, mode
+        - Standard deviation
+
+Unit 4: Trigonometry
+    Topic 1: Trigonometric Ratios
+        - Sine, cosine, tangent
+        - Applications in geometry
+    Topic 2: Graphs of Trigonometric Functions
+        - Period, amplitude, phase shift

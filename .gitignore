@@ -1,0 +1,108 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+venv.bak/
+studypal_env/
+
+# Environment variables (secrets) - keep only in local .env, do NOT commit
+.env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Data directories - ignore contents but keep directory structure using .gitkeep
+data/*
+!data/**/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Vector indexes (FAISS files) - keep folder but ignore generated files
+vector_indexes/*
+!vector_indexes/.gitkeep
+
+# Editor directories and files
+.vscode/
+*.suo
+*.user
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Test and coverage
+.pytest_cache/
+.mypy_cache/
+.tox/
+.coverage
+coverage.xml
+htmlcov/
+
+# Pip
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/node_modules/
+
+# Docker
+docker-compose.override.yml
+
+# Databases
+*.sqlite3
+*.db
+
+# Ignore local IDE/run artifacts
+.idea/
+/.idea
+
+UPLOAD FILE STUDY PAL/
+
+# Large / common binary and document files (avoid tracking heavy files like PDFs, installers, archives, and media)
+# NOTE: This prevents new files from being tracked. To remove previously committed large files you must
+# remove them from the index/history (see guidance in the repo README or use git-filter-repo / BFG).
+*.pdf
+*.exe
+*.msi
+*.iso
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Media
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.mp3
+*.wav
+
+# Office/document formats that can be large
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.xlsx
+*.xls

@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pydantic
+motor
+pymongo
+faiss-cpu
+openai
+python-dotenv
+PyPDF2
+python-docx
+boto3
+langchain
+langchain-openai
+langchain-community
+python-multipart

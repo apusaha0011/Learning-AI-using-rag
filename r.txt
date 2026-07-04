@@ -1,0 +1,19 @@
+# AI & RAG Core
+openai
+langchain
+langchain-openai
+faiss-cpu
+
+# Database
+pymongo
+
+# Document Processing
+pypdf2
+python-docx
+
+# AWS Services
+boto3
+
+# Basic Dependencies
+numpy
+python-dotenv

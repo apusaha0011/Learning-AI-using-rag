@@ -1,0 +1,3016 @@
+{
+  "success": true,
+  "message": "Content generation completed successfully for Mathematical Methods",
+  "subject_id": null,
+  "content_summary": null,
+  "processing_stats": {
+    "total_topics": 4,
+    "successful_topics": 4,
+    "failed_topics": 0,
+    "total_flashcards": 60,
+    "total_quiz_questions": 80,
+    "total_notes": 4,
+    "processing_errors": []
+  },
+  "generated_content": {
+    "units": [
+      {
+        "name": "Fundamental Mathematical Concepts",
+        "description": "Core mathematical principles and techniques",
+        "topics": [
+          {
+            "name": "Basic Operations and Equations",
+            "description": "Fundamental mathematical operations and problem-solving",
+            "flashcards": [
+              {
+                "cardId": "fc_001",
+                "front": "What is the expansion of (x+y)^n?",
+                "back": "(x^n) + (n choose 1)(x^(n-1))(y) + ... + (n choose r)(x^(n-r))(y^r) + ... + (y^n)",
+                "explanation": "Using the binomial theorem to expand expressions",
+                "stepBySolution": "1) Apply binomial theorem 2) Expand each term",
+                "difficulty": "medium",
+                "keywords": [
+                  "binomial theorem",
+                  "expansion",
+                  "coefficients"
+                ],
+                "examples": [
+                  "(2x-1)^3"
+                ],
+                "relatedConcepts": [
+                  "polynomials",
+                  "cubic functions"
+                ]
+              },
+              {
+                "cardId": "fc_002",
+                "front": "What are the objectives of studying calculus?",
+                "back": "Recall, use, communicate mathematical knowledge, evaluate solutions, justify procedures, solve problems",
+                "explanation": "Understanding the goals of calculus study",
+                "stepBySolution": "1) Recall knowledge 2) Apply knowledge in various contexts",
+                "difficulty": "easy",
+                "keywords": [
+                  "calculus",
+                  "objectives",
+                  "mathematical knowledge"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "derivatives",
+                  "curve sketching"
+                ]
+              },
+              {
+                "cardId": "fc_003",
+                "front": "Define exponential functions",
+                "back": "Functions in the form y = r^x where r > 0",
+                "explanation": "Understanding the nature of exponential functions",
+                "stepBySolution": "1) Identify base value 2) Determine behavior as x changes",
+                "difficulty": "easy",
+                "keywords": [
+                  "exponential functions",
+                  "base value",
+                  "behavior"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "exponential equations",
+                  "graphing functions"
+                ]
+              },
+              {
+                "cardId": "fc_004",
+                "front": "What are logarithms?",
+                "back": "Indices where a^x = b is equivalent to x = log_a(b)",
+                "explanation": "Defining logarithms and their relationship to indices",
+                "stepBySolution": "1) Convert between exponential and logarithmic forms 2) Apply logarithmic laws",
+                "difficulty": "medium",
+                "keywords": [
+                  "logarithms",
+                  "indices",
+                  "logarithmic laws"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "logarithmic functions",
+                  "equations involving indices"
+                ]
+              },
+              {
+                "cardId": "fc_005",
+                "front": "What is the fundamental theorem of calculus?",
+                "back": "∫f(x)dx from a to b = F(b) - F(a)",
+                "explanation": "Understanding the relationship between derivatives and integrals",
+                "stepBySolution": "1) Apply fundamental theorem 2) Calculate definite integrals",
+                "difficulty": "hard",
+                "keywords": [
+                  "fundamental theorem of calculus",
+                  "definite integrals",
+                  "area under curve"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "integration",
+                  "limits"
+                ]
+              },
+              {
+                "cardId": "fc_006",
+                "front": "How do you solve cubic equations?",
+                "back": "Using technology or algebraically if factorized",
+                "explanation": "Methods for solving cubic equations",
+                "stepBySolution": "1) Factorize if possible 2) Use technology for complex cases",
+                "difficulty": "medium",
+                "keywords": [
+                  "cubic equations",
+                  "solving methods",
+                  "factorization"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "polynomial functions",
+                  "graphing cubic functions"
+                ]
+              },
+              {
+                "cardId": "fc_007",
+                "front": "What are the qualitative features of y = rx?",
+                "back": "Includes asymptote and intercept",
+                "explanation": "Identifying characteristics of exponential functions",
+                "stepBySolution": "1) Determine asymptote 2) Find intercepts",
+                "difficulty": "easy",
+                "keywords": [
+                  "qualitative features",
+                  "exponential functions",
+                  "asymptote"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "graphing exponential functions",
+                  "equations involving exponential functions"
+                ]
+              },
+              {
+                "cardId": "fc_008",
+                "front": "What are the laws of logarithms?",
+                "back": "Various rules like log_a(x) + log_a(y) = log_a(xy)",
+                "explanation": "Understanding the properties of logarithmic functions",
+                "stepBySolution": "1) Apply logarithmic laws to simplify expressions 2) Solve equations involving logarithms",
+                "difficulty": "medium",
+                "keywords": [
+                  "laws of logarithms",
+                  "logarithmic properties",
+                  "solving equations"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "logarithmic equations",
+                  "logarithmic functions"
+                ]
+              },
+              {
+                "cardId": "fc_009",
+                "front": "How do you estimate area under a curve?",
+                "back": "Using sums of the form ∑f(xi)δxi",
+                "explanation": "Methods for approximating area using calculus",
+                "stepBySolution": "1) Divide curve into intervals 2) Calculate sum of areas",
+                "difficulty": "hard",
+                "keywords": [
+                  "area under curve",
+                  "estimation",
+                  "sums"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "definite integrals",
+                  "limits"
+                ]
+              },
+              {
+                "cardId": "fc_010",
+                "front": "What is the limit definition of definite integrals?",
+                "back": "∫f(x)dx as a limit of sums of the form ∑f(xi)δxi",
+                "explanation": "Understanding the concept of definite integrals as limits",
+                "stepBySolution": "1) Break interval into smaller parts 2) Sum up areas as parts approach zero",
+                "difficulty": "hard",
+                "keywords": [
+                  "definite integrals",
+                  "limit definition",
+                  "sums"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "fundamental theorem of calculus",
+                  "integration"
+                ]
+              },
+              {
+                "cardId": "fc_011",
+                "front": "What is the equation for exponential growth?",
+                "back": "y = a(1 + r)^t",
+                "explanation": "Modeling exponential growth scenarios",
+                "stepBySolution": "1) Identify initial value and growth rate 2) Calculate values over time",
+                "difficulty": "medium",
+                "keywords": [
+                  "exponential growth",
+                  "modeling",
+                  "growth rate"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "exponential functions",
+                  "applications of exponential growth"
+                ]
+              },
+              {
+                "cardId": "fc_012",
+                "front": "How do you determine the equation of a tangent line?",
+                "back": "Using the derivative of the function at the point of tangency",
+                "explanation": "Finding equations of tangents using calculus",
+                "stepBySolution": "1) Find derivative of function 2) Substitute point into derivative",
+                "difficulty": "medium",
+                "keywords": [
+                  "tangent line",
+                  "derivative",
+                  "point of tangency"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "curve sketching",
+                  "applications of derivatives"
+                ]
+              },
+              {
+                "cardId": "fc_013",
+                "front": "What is the relationship between logarithms and indices?",
+                "back": "log_a(x) = log_b(x) / log_b(a)",
+                "explanation": "Converting between logarithmic and exponential forms",
+                "stepBySolution": "1) Use change of base formula 2) Simplify expressions",
+                "difficulty": "medium",
+                "keywords": [
+                  "logarithms",
+                  "indices",
+                  "change of base formula"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "logarithmic laws",
+                  "equations involving logarithms"
+                ]
+              },
+              {
+                "cardId": "fc_014",
+                "front": "What is the process for solving equations involving exponential functions?",
+                "back": "Use logarithms to isolate the exponential term",
+                "explanation": "Techniques for solving equations with exponential components",
+                "stepBySolution": "1) Take logarithm of both sides 2) Solve for the variable",
+                "difficulty": "medium",
+                "keywords": [
+                  "equations",
+                  "exponential functions",
+                  "isolating terms"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "exponential equations",
+                  "logarithmic functions"
+                ]
+              },
+              {
+                "cardId": "fc_015",
+                "front": "How do you calculate instantaneous rates of change?",
+                "back": "By finding the derivative of the function at a specific point",
+                "explanation": "Determining rates of change using calculus concepts",
+                "stepBySolution": "1) Find derivative of function 2) Evaluate at given point",
+                "difficulty": "medium",
+                "keywords": [
+                  "instantaneous rates of change",
+                  "derivatives",
+                  "specific point"
+                ],
+                "examples": [],
+                "relatedConcepts": [
+                  "curve sketching",
+                  "applications of derivatives"
+                ]
+              }
+            ],
+            "quizzes": [
+              {
+                "title": "Quiz: Basic Operations and Equations",
+                "questions": [
+                  {
+                    "questionId": "formula_q_001",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_002",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_003",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_004",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_005",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_006",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_007",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_008",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_009",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_010",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_011",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_012",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_013",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_014",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_015",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_016",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_017",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_018",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_019",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_020",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  }
+                ]
+              }
+            ],
+            "notes": [
+              {
+                "noteTitle": "Basic Operations and Equations - Comprehensive Study Guide",
+                "noteType": "topic_wise",
+                "content": "# Basic Operations and Equations\n\n## Introduction\n\nBasic Operations and Equations form the foundation of mathematical problem-solving. These concepts involve fundamental arithmetic operations such as addition, subtraction, multiplication, and division, as well as solving equations to find unknown values. Understanding these basics is crucial for advanced mathematical concepts.\n\n## Key Concepts\n\n### Concept 1\nBasic arithmetic operations: Addition, Subtraction, Multiplication, Division\n\n### Important Formulas\n\n1. Addition: a + b = c\n2. Subtraction: a - b = c\n3. Multiplication: a * b = c\n4. Division: a / b = c\n\n## Applications\n\nBasic Operations and Equations are used in various real-world scenarios such as budgeting, calculating distances, solving proportions, and many more. These concepts are essential in everyday life and various professions.\n\n## Summary\n\nMastering Basic Operations and Equations is essential for building a strong mathematical foundation and solving complex problems effectively.\n",
+                "sections": [
+                  {
+                    "sectionTitle": "Introduction and Overview",
+                    "sectionContent": "Basic Operations and Equations are fundamental mathematical concepts that are essential for problem-solving. Students will learn the basic arithmetic operations and how to solve equations to find unknown values. Prerequisites include a basic understanding of numbers and arithmetic operations.",
+                    "order": 1,
+                    "wordCount": 200,
+                    "keyPoints": [
+                      "Importance of Basic Operations",
+                      "Fundamental concepts",
+                      "Problem-solving skills"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Key Concepts and Definitions",
+                    "sectionContent": "Basic concepts include addition, subtraction, multiplication, and division. Definitions of terms like operands, operators, and equations are crucial. Examples: 2 + 3 = 5, 4 * 6 = 24.",
+                    "order": 2,
+                    "wordCount": 400,
+                    "keyPoints": [
+                      "Arithmetic operations",
+                      "Equation solving",
+                      "Operands and operators"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Detailed Explanations and Examples",
+                    "sectionContent": "Detailed explanations of addition, subtraction, multiplication, and division with step-by-step examples. Solving equations like 2x + 5 = 11. Practical applications in budgeting, time calculations, and more.",
+                    "order": 3,
+                    "wordCount": 500,
+                    "keyPoints": [
+                      "Step-by-step arithmetic",
+                      "Equation solving techniques",
+                      "Real-life examples"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Applications and Real-World Connections",
+                    "sectionContent": "Real-world applications include calculating discounts, determining distances, and solving proportions. Connections to fields like finance, engineering, and science.",
+                    "order": 4,
+                    "wordCount": 300,
+                    "keyPoints": [
+                      "Financial calculations",
+                      "Engineering applications",
+                      "Scientific problem-solving"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Summary and Key Takeaways",
+                    "sectionContent": "Key takeaways include mastering arithmetic operations, understanding equations, and applying these concepts in various scenarios. Essential formulas to remember: a + b = c, a * b = c.",
+                    "order": 5,
+                    "wordCount": 200,
+                    "keyPoints": [
+                      "Mastering basics",
+                      "Practical applications",
+                      "Formula retention"
+                    ]
+                  }
+                ],
+                "keyPoints": [
+                  "Importance of arithmetic operations",
+                  "Equation solving skills",
+                  "Real-world applications of math",
+                  "Formula retention for problem-solving"
+                ],
+                "relatedTopics": [
+                  "Algebraic Expressions",
+                  "Linear Equations"
+                ],
+                "wordCount": 1600,
+                "readingTime": 8,
+                "difficultyLevel": "medium",
+                "prerequisites": [
+                  "Basic understanding of numbers",
+                  "Arithmetic operations"
+                ],
+                "learningObjectives": [
+                  "Master arithmetic operations",
+                  "Solve equations accurately",
+                  "Apply math in real-life situations"
+                ]
+              }
+            ],
+            "generation_errors": []
+          },
+          {
+            "name": "Mathematical Reasoning",
+            "description": "Logical thinking and mathematical proof techniques",
+            "flashcards": [
+              {
+                "cardId": "fc_001",
+                "front": "What is mathematical reasoning?",
+                "back": "A way of thinking where problems are explored and solved through observation, reflection, and logical reasoning",
+                "explanation": "Mathematical reasoning involves using logic to solve problems",
+                "stepBySolution": "1) Observe 2) Reflect 3) Apply logic",
+                "difficulty": "medium",
+                "keywords": [
+                  "mathematical reasoning",
+                  "logic",
+                  "problems"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "logic",
+                  "problem-solving"
+                ]
+              },
+              {
+                "cardId": "fc_002",
+                "front": "What is the importance of mathematical reasoning?",
+                "back": "It helps in investigating patterns, order, generality, and uncertainty",
+                "explanation": "Mathematical reasoning is essential for problem-solving and critical thinking",
+                "stepBySolution": "1) Investigate patterns 2) Analyze order 3) Explore generality",
+                "difficulty": "medium",
+                "keywords": [
+                  "importance",
+                  "patterns",
+                  "critical thinking"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "problem-solving",
+                  "critical thinking"
+                ]
+              },
+              {
+                "cardId": "fc_003",
+                "front": "What are the objectives of mathematical reasoning?",
+                "back": "Recall, use, communicate, evaluate, justify procedures, and solve mathematical problems",
+                "explanation": "The objectives focus on applying mathematical knowledge in various ways",
+                "stepBySolution": "1) Recall knowledge 2) Use knowledge 3) Communicate knowledge",
+                "difficulty": "medium",
+                "keywords": [
+                  "objectives",
+                  "apply knowledge",
+                  "mathematical problems"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "problem-solving",
+                  "communication"
+                ]
+              },
+              {
+                "cardId": "fc_004",
+                "front": "How do students communicate mathematical knowledge?",
+                "back": "By using mathematical language and everyday language, organizing information graphically and symbolically",
+                "explanation": "Communication in mathematics involves using appropriate language and representations",
+                "stepBySolution": "1) Use mathematical language 2) Organize information",
+                "difficulty": "medium",
+                "keywords": [
+                  "communication",
+                  "language",
+                  "representations"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "language use",
+                  "representation"
+                ]
+              },
+              {
+                "cardId": "fc_005",
+                "front": "What is the role of evaluating solutions in mathematical reasoning?",
+                "back": "To interpret results, verify with estimation skills, assess implications, strengths, limitations, and consider alternative methods",
+                "explanation": "Evaluation helps in ensuring the accuracy and relevance of mathematical solutions",
+                "stepBySolution": "1) Interpret results 2) Verify with estimation 3) Assess implications",
+                "difficulty": "medium",
+                "keywords": [
+                  "evaluation",
+                  "interpretation",
+                  "accuracy"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "accuracy assessment",
+                  "alternative methods"
+                ]
+              },
+              {
+                "cardId": "fc_006",
+                "front": "Why is justifying procedures and decisions important in mathematical reasoning?",
+                "back": "To explain reasoning, make relationships evident, logically organize arguments, and provide reasons for choices and conclusions",
+                "explanation": "Justification enhances the clarity and validity of mathematical processes",
+                "stepBySolution": "1) Explain reasoning 2) Organize arguments 3) Provide reasons",
+                "difficulty": "medium",
+                "keywords": [
+                  "justification",
+                  "clarity",
+                  "validity"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "reasoning explanation",
+                  "argument organization"
+                ]
+              },
+              {
+                "cardId": "fc_007",
+                "front": "How do students solve mathematical problems?",
+                "back": "By analyzing the problem context, translating information into mathematical forms, making decisions on techniques and technology, and developing solutions",
+                "explanation": "Problem-solving involves a systematic approach to finding solutions",
+                "stepBySolution": "1) Analyze context 2) Translate information 3) Make decisions",
+                "difficulty": "medium",
+                "keywords": [
+                  "problem-solving",
+                  "systematic approach",
+                  "solutions"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "systematic approach",
+                  "solution development"
+                ]
+              },
+              {
+                "cardId": "fc_008",
+                "front": "What is the process of recalling mathematical knowledge?",
+                "back": "Recognizing features of remembered information such as concepts, rules, definitions, techniques, and algorithms",
+                "explanation": "Recalling involves retrieving stored mathematical information",
+                "stepBySolution": "1) Recognize features 2) Retrieve information",
+                "difficulty": "medium",
+                "keywords": [
+                  "recalling",
+                  "retrieval",
+                  "stored information"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "information retrieval",
+                  "memory recognition"
+                ]
+              },
+              {
+                "cardId": "fc_009",
+                "front": "How do students use mathematical knowledge?",
+                "back": "By applying relevant concepts, rules, definitions, techniques, and algorithms in calculations with or without technology",
+                "explanation": "Applying knowledge involves using mathematical concepts in practical situations",
+                "stepBySolution": "1) Apply concepts 2) Use techniques",
+                "difficulty": "medium",
+                "keywords": [
+                  "applying knowledge",
+                  "practical situations",
+                  "calculations"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "application",
+                  "calculation"
+                ]
+              },
+              {
+                "cardId": "fc_010",
+                "front": "What is the significance of mathematical language in communication?",
+                "back": "It helps in conveying mathematical ideas accurately and effectively",
+                "explanation": "Mathematical language ensures precision in conveying mathematical concepts",
+                "stepBySolution": "1) Convey ideas accurately 2) Ensure precision",
+                "difficulty": "medium",
+                "keywords": [
+                  "mathematical language",
+                  "precision",
+                  "conveyance"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "accuracy",
+                  "effective communication"
+                ]
+              },
+              {
+                "cardId": "fc_011",
+                "front": "Why is interpreting mathematical results important?",
+                "back": "To understand the implications, strengths, and limitations of solutions in the given context",
+                "explanation": "Interpretation aids in making informed decisions based on mathematical outcomes",
+                "stepBySolution": "1) Understand implications 2) Identify strengths",
+                "difficulty": "medium",
+                "keywords": [
+                  "interpretation",
+                  "informed decisions",
+                  "mathematical outcomes"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "decision-making",
+                  "outcome analysis"
+                ]
+              },
+              {
+                "cardId": "fc_012",
+                "front": "What is the role of estimation skills in mathematical reasoning?",
+                "back": "To verify results by approximating values and checking calculations for reasonableness",
+                "explanation": "Estimation helps in quickly assessing the correctness of mathematical solutions",
+                "stepBySolution": "1) Approximate values 2) Check calculations",
+                "difficulty": "medium",
+                "keywords": [
+                  "estimation skills",
+                  "approximation",
+                  "correctness"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "value approximation",
+                  "correctness assessment"
+                ]
+              },
+              {
+                "cardId": "fc_013",
+                "front": "How do students organize information in mathematical reasoning?",
+                "back": "By presenting information graphically and symbolically to describe and represent mathematical models",
+                "explanation": "Organizing information visually enhances understanding and clarity",
+                "stepBySolution": "1) Present graphically 2) Describe models",
+                "difficulty": "medium",
+                "keywords": [
+                  "organize information",
+                  "visual representation",
+                  "clarity"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "visual organization",
+                  "model representation"
+                ]
+              },
+              {
+                "cardId": "fc_014",
+                "front": "Why is reflecting on mathematical results important?",
+                "back": "To assess whether the problem has been solved and consider the need for alternative methods or refinements",
+                "explanation": "Reflection aids in continuous improvement and optimization of mathematical processes",
+                "stepBySolution": "1) Assess solution 2) Consider alternatives",
+                "difficulty": "medium",
+                "keywords": [
+                  "reflection",
+                  "continuous improvement",
+                  "optimization"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "problem assessment",
+                  "process optimization"
+                ]
+              },
+              {
+                "cardId": "fc_015",
+                "front": "What is the purpose of developing mathematical models?",
+                "back": "To apply concepts, techniques, and technology in solving mathematical problems",
+                "explanation": "Model development aids in representing real-world situations mathematically",
+                "stepBySolution": "1) Apply concepts 2) Use technology",
+                "difficulty": "medium",
+                "keywords": [
+                  "model development",
+                  "real-world situations",
+                  "representation"
+                ],
+                "examples": [
+                  "example1"
+                ],
+                "relatedConcepts": [
+                  "real-world application",
+                  "problem representation"
+                ]
+              }
+            ],
+            "quizzes": [
+              {
+                "title": "Quiz: Mathematical Reasoning",
+                "questions": [
+                  {
+                    "questionId": "formula_q_001",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_002",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_003",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_004",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_005",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_006",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_007",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_008",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_009",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_010",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_011",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_012",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_013",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_014",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_015",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_016",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_017",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_018",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_019",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_020",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  }
+                ]
+              }
+            ],
+            "notes": [
+              {
+                "noteTitle": "Mathematical Reasoning - Comprehensive Study Guide",
+                "noteType": "topic_wise",
+                "content": "# Mathematical Reasoning\n\n## Introduction\n\nMathematical reasoning involves logical thinking and proof techniques to solve mathematical problems. It is a fundamental aspect of mathematics that helps in exploring patterns, order, generality, and uncertainty. Through observation, reflection, and logical reasoning, mathematical reasoning provides a systematic approach to problem-solving.\n\n## Key Concepts\n\n### Concept 1\nMathematical Knowledge Recall: This concept involves recognizing relevant concepts, rules, definitions, techniques, and algorithms from memory. It is essential for building a strong foundation in mathematics.\n\n### Important Formulas\n\n- Mathematical Knowledge Use: Applying relevant mathematical concepts, rules, definitions, techniques, and algorithms to solve problems effectively.\n\n## Applications\n\nMathematical reasoning is applied in various real-world scenarios such as engineering, computer science, finance, and physics. It helps in making informed decisions, analyzing data, and solving complex problems.\n\n## Summary\n\nMathematical reasoning is a crucial skill that enhances logical thinking, problem-solving abilities, and decision-making processes.\n",
+                "sections": [
+                  {
+                    "sectionTitle": "Introduction and Overview",
+                    "sectionContent": "Comprehensive introduction covering the topic's importance, context, and what students will learn",
+                    "order": 1,
+                    "wordCount": 200,
+                    "keyPoints": [
+                      "Context and importance",
+                      "Learning objectives",
+                      "Prerequisites"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Key Concepts and Definitions",
+                    "sectionContent": "Detailed explanations of all important concepts, terms, and definitions with examples",
+                    "order": 2,
+                    "wordCount": 400,
+                    "keyPoints": [
+                      "Core definitions",
+                      "Important concepts",
+                      "Key terminology"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Detailed Explanations and Examples",
+                    "sectionContent": "In-depth explanations with step-by-step examples and practical applications",
+                    "order": 3,
+                    "wordCount": 500,
+                    "keyPoints": [
+                      "Step-by-step explanations",
+                      "Worked examples",
+                      "Problem-solving approaches"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Applications and Real-World Connections",
+                    "sectionContent": "How the concepts apply in real life, practical uses, and connections to other topics",
+                    "order": 4,
+                    "wordCount": 300,
+                    "keyPoints": [
+                      "Real-world applications",
+                      "Practical examples",
+                      "Cross-topic connections"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Summary and Key Takeaways",
+                    "sectionContent": "Comprehensive summary of all important points, formulas, and concepts to remember",
+                    "order": 5,
+                    "wordCount": 200,
+                    "keyPoints": [
+                      "Essential formulas",
+                      "Key concepts to remember",
+                      "Study tips"
+                    ]
+                  }
+                ],
+                "keyPoints": [
+                  "Comprehensive point 1",
+                  "Important concept 2",
+                  "Key formula 3",
+                  "Practical application 4"
+                ],
+                "relatedTopics": [
+                  "Connected topic 1",
+                  "Related concept 2"
+                ],
+                "wordCount": 1600,
+                "readingTime": 8,
+                "difficultyLevel": "medium",
+                "prerequisites": [
+                  "Required background knowledge"
+                ],
+                "learningObjectives": [
+                  "Understand core concepts thoroughly",
+                  "Apply knowledge to solve problems",
+                  "Connect to real-world applications"
+                ]
+              }
+            ],
+            "generation_errors": []
+          }
+        ]
+      },
+      {
+        "name": "Applied Mathematics",
+        "description": "Real-world applications of mathematical concepts",
+        "topics": [
+          {
+            "name": "Problem Solving Techniques",
+            "description": "Systematic approaches to mathematical problems",
+            "flashcards": [
+              {
+                "cardId": "fc_001",
+                "front": "What is problem solving?",
+                "back": "Systematic approach to finding solutions",
+                "explanation": "Problem solving involves using logical and analytical methods to solve complex issues",
+                "stepBySolution": "1) Identify the problem 2) Analyze the problem 3) Generate possible solutions",
+                "difficulty": "medium",
+                "keywords": [
+                  "problem solving",
+                  "solutions"
+                ],
+                "examples": [
+                  "Solving a math equation"
+                ],
+                "relatedConcepts": [
+                  "Critical thinking"
+                ]
+              },
+              {
+                "cardId": "fc_002",
+                "front": "Define critical thinking",
+                "back": "Process of actively analyzing, evaluating, and synthesizing information",
+                "explanation": "Critical thinking involves making reasoned judgments that are logical and well-thought-out",
+                "stepBySolution": "1) Identify the issue 2) Gather information 3) Evaluate evidence",
+                "difficulty": "medium",
+                "keywords": [
+                  "critical thinking",
+                  "analysis"
+                ],
+                "examples": [
+                  "Evaluating arguments"
+                ],
+                "relatedConcepts": [
+                  "Problem solving"
+                ]
+              },
+              {
+                "cardId": "fc_003",
+                "front": "What is the importance of brainstorming in problem solving?",
+                "back": "To generate creative ideas and solutions",
+                "explanation": "Brainstorming allows for the exploration of various possibilities without judgment",
+                "stepBySolution": "1) Set a goal 2) Generate ideas 3) Evaluate and refine",
+                "difficulty": "medium",
+                "keywords": [
+                  "brainstorming",
+                  "creative solutions"
+                ],
+                "examples": [
+                  "Team brainstorming session"
+                ],
+                "relatedConcepts": [
+                  "Creativity"
+                ]
+              },
+              {
+                "cardId": "fc_004",
+                "front": "Explain the concept of root cause analysis",
+                "back": "Method used to identify the underlying cause of a problem",
+                "explanation": "Root cause analysis helps in addressing issues at their core to prevent recurrence",
+                "stepBySolution": "1) Define the problem 2) Identify possible causes 3) Determine the root cause",
+                "difficulty": "medium",
+                "keywords": [
+                  "root cause analysis",
+                  "underlying cause"
+                ],
+                "examples": [
+                  "Investigating a production delay"
+                ],
+                "relatedConcepts": [
+                  "Problem solving"
+                ]
+              },
+              {
+                "cardId": "fc_005",
+                "front": "What is the role of decision making in problem solving?",
+                "back": "Process of choosing the best course of action from available alternatives",
+                "explanation": "Decision making is crucial in problem solving to select the most effective solution",
+                "stepBySolution": "1) Identify options 2) Evaluate alternatives 3) Make a decision",
+                "difficulty": "medium",
+                "keywords": [
+                  "decision making",
+                  "alternatives"
+                ],
+                "examples": [
+                  "Choosing a career path"
+                ],
+                "relatedConcepts": [
+                  "Critical thinking"
+                ]
+              },
+              {
+                "cardId": "fc_006",
+                "front": "Define the term 'heuristic'",
+                "back": "A practical approach to problem solving or learning",
+                "explanation": "Heuristics are mental shortcuts or rules of thumb used to simplify decision making",
+                "stepBySolution": "1) Apply a heuristic 2) Evaluate effectiveness 3) Adjust if needed",
+                "difficulty": "medium",
+                "keywords": [
+                  "heuristic",
+                  "mental shortcuts"
+                ],
+                "examples": [
+                  "Using trial and error"
+                ],
+                "relatedConcepts": [
+                  "Decision making"
+                ]
+              },
+              {
+                "cardId": "fc_007",
+                "front": "What is the importance of SWOT analysis in problem solving?",
+                "back": "To assess strengths, weaknesses, opportunities, and threats related to a situation",
+                "explanation": "SWOT analysis helps in strategic planning and decision making",
+                "stepBySolution": "1) Identify strengths and weaknesses 2) Evaluate opportunities and threats 3) Develop strategies",
+                "difficulty": "medium",
+                "keywords": [
+                  "SWOT analysis",
+                  "strategic planning"
+                ],
+                "examples": [
+                  "Analyzing a business venture"
+                ],
+                "relatedConcepts": [
+                  "Decision making"
+                ]
+              },
+              {
+                "cardId": "fc_008",
+                "front": "Explain the concept of lateral thinking",
+                "back": "Method of solving problems through an indirect and creative approach",
+                "explanation": "Lateral thinking involves looking at a problem from different perspectives",
+                "stepBySolution": "1) Challenge assumptions 2) Explore unconventional ideas 3) Find unique solutions",
+                "difficulty": "medium",
+                "keywords": [
+                  "lateral thinking",
+                  "creative approach"
+                ],
+                "examples": [
+                  "Solving a riddle"
+                ],
+                "relatedConcepts": [
+                  "Creativity"
+                ]
+              },
+              {
+                "cardId": "fc_009",
+                "front": "What is the role of trial and error in problem solving?",
+                "back": "Method of finding a solution by trying different possibilities until success",
+                "explanation": "Trial and error is a common approach when the problem does not have a clear solution",
+                "stepBySolution": "1) Attempt different methods 2) Learn from mistakes 3) Refine the approach",
+                "difficulty": "medium",
+                "keywords": [
+                  "trial and error",
+                  "experimentation"
+                ],
+                "examples": [
+                  "Assembling a puzzle"
+                ],
+                "relatedConcepts": [
+                  "Heuristic"
+                ]
+              },
+              {
+                "cardId": "fc_010",
+                "front": "Define the term 'fishbone diagram'",
+                "back": "Visual tool used to identify possible causes of a problem",
+                "explanation": "Fishbone diagrams help in organizing and analyzing factors contributing to an issue",
+                "stepBySolution": "1) Identify main problem 2) List potential causes 3) Analyze relationships",
+                "difficulty": "medium",
+                "keywords": [
+                  "fishbone diagram",
+                  "cause analysis"
+                ],
+                "examples": [
+                  "Investigating customer complaints"
+                ],
+                "relatedConcepts": [
+                  "Root cause analysis"
+                ]
+              },
+              {
+                "cardId": "fc_011",
+                "front": "What is the significance of Pareto analysis in problem solving?",
+                "back": "Method of prioritizing issues based on their impact",
+                "explanation": "Pareto analysis helps in focusing on critical problems that have the most significant effects",
+                "stepBySolution": "1) Collect data on issues 2) Rank by importance 3) Address top priorities",
+                "difficulty": "medium",
+                "keywords": [
+                  "Pareto analysis",
+                  "prioritization"
+                ],
+                "examples": [
+                  "Improving product quality"
+                ],
+                "relatedConcepts": [
+                  "Decision making"
+                ]
+              },
+              {
+                "cardId": "fc_012",
+                "front": "Explain the concept of the 5 Whys technique",
+                "back": "Method of asking 'why' repeatedly to uncover the root cause of a problem",
+                "explanation": "The 5 Whys technique helps in digging deeper to understand the underlying issues",
+                "stepBySolution": "1) Ask 'why' for each answer 2) Identify patterns 3) Address the root cause",
+                "difficulty": "medium",
+                "keywords": [
+                  "5 Whys technique",
+                  "root cause"
+                ],
+                "examples": [
+                  "Investigating equipment breakdowns"
+                ],
+                "relatedConcepts": [
+                  "Root cause analysis"
+                ]
+              },
+              {
+                "cardId": "fc_013",
+                "front": "What is the role of decision trees in problem solving?",
+                "back": "Visual tool used to map out possible decisions and their outcomes",
+                "explanation": "Decision trees help in evaluating different choices and their potential consequences",
+                "stepBySolution": "1) List decision options 2) Determine outcomes 3) Select the best path",
+                "difficulty": "medium",
+                "keywords": [
+                  "decision trees",
+                  "outcomes"
+                ],
+                "examples": [
+                  "Choosing investment strategies"
+                ],
+                "relatedConcepts": [
+                  "Decision making"
+                ]
+              },
+              {
+                "cardId": "fc_014",
+                "front": "Define the term 'force field analysis'",
+                "back": "Method of evaluating factors that support and hinder a desired change",
+                "explanation": "Force field analysis assists in understanding the forces influencing a situation",
+                "stepBySolution": "1) Identify driving and restraining forces 2) Analyze impact 3) Develop strategies",
+                "difficulty": "medium",
+                "keywords": [
+                  "force field analysis",
+                  "change management"
+                ],
+                "examples": [
+                  "Implementing new policies"
+                ],
+                "relatedConcepts": [
+                  "SWOT analysis"
+                ]
+              },
+              {
+                "cardId": "fc_015",
+                "front": "What is the importance of the SCAMPER technique in problem solving?",
+                "back": "Method of generating creative ideas by exploring different aspects of a problem",
+                "explanation": "SCAMPER helps in sparking innovation and thinking outside the box",
+                "stepBySolution": "1) Substitute elements 2) Combine ideas 3) Adapt existing concepts",
+                "difficulty": "medium",
+                "keywords": [
+                  "SCAMPER technique",
+                  "creativity"
+                ],
+                "examples": [
+                  "Designing a new product"
+                ],
+                "relatedConcepts": [
+                  "Lateral thinking"
+                ]
+              }
+            ],
+            "quizzes": [
+              {
+                "title": "Quiz: Problem Solving Techniques",
+                "questions": [
+                  {
+                    "questionId": "general_q_001",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_002",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_003",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_004",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_005",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_006",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_007",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_008",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_009",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_010",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_011",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_012",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_013",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_014",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_015",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_016",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_017",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_018",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_019",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  },
+                  {
+                    "questionId": "general_q_020",
+                    "questionText": "Which of the following best describes a fundamental concept in Problem Solving Techniques?",
+                    "questionType": "mcq",
+                    "options": [
+                      "A core principle essential to Problem Solving Techniques",
+                      "A minor detail with limited importance",
+                      "An outdated theory no longer relevant",
+                      "A concept from a different subject area",
+                      "An optional topic for advanced study"
+                    ],
+                    "correctAnswer": "A core principle essential to Problem Solving Techniques",
+                    "explanation": "Understanding fundamental concepts is crucial for success in Problem Solving Techniques.",
+                    "stepBySolution": "1) Identify key characteristics 2) Eliminate obviously incorrect options 3) Select the most comprehensive answer",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "understand",
+                    "timeAllocation": 90
+                  }
+                ]
+              }
+            ],
+            "notes": [
+              {
+                "noteTitle": "Problem Solving Techniques - Comprehensive Study Guide",
+                "noteType": "topic_wise",
+                "content": "# Problem Solving Techniques\n\n## Introduction\n\nDetailed introduction with context and importance...\n\n## Key Concepts\n\n### Concept 1\nDetailed explanation with examples...\n\n### Important Formulas\n\nFormula explanations and applications...\n\n## Applications\n\nReal-world applications and examples...\n\n## Summary\n\nKey takeaways and important points to remember...",
+                "sections": [
+                  {
+                    "sectionTitle": "Introduction and Overview",
+                    "sectionContent": "Comprehensive introduction covering the topic's importance, context, and what students will learn",
+                    "order": 1,
+                    "wordCount": 200,
+                    "keyPoints": [
+                      "Context and importance",
+                      "Learning objectives",
+                      "Prerequisites"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Key Concepts and Definitions",
+                    "sectionContent": "Detailed explanations of all important concepts, terms, and definitions with examples",
+                    "order": 2,
+                    "wordCount": 400,
+                    "keyPoints": [
+                      "Core definitions",
+                      "Important concepts",
+                      "Key terminology"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Detailed Explanations and Examples",
+                    "sectionContent": "In-depth explanations with step-by-step examples and practical applications",
+                    "order": 3,
+                    "wordCount": 500,
+                    "keyPoints": [
+                      "Step-by-step explanations",
+                      "Worked examples",
+                      "Problem-solving approaches"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Applications and Real-World Connections",
+                    "sectionContent": "How the concepts apply in real life, practical uses, and connections to other topics",
+                    "order": 4,
+                    "wordCount": 300,
+                    "keyPoints": [
+                      "Real-world applications",
+                      "Practical examples",
+                      "Cross-topic connections"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Summary and Key Takeaways",
+                    "sectionContent": "Comprehensive summary of all important points, formulas, and concepts to remember",
+                    "order": 5,
+                    "wordCount": 200,
+                    "keyPoints": [
+                      "Essential formulas",
+                      "Key concepts to remember",
+                      "Study tips"
+                    ]
+                  }
+                ],
+                "keyPoints": [
+                  "Comprehensive point 1",
+                  "Important concept 2",
+                  "Key formula 3",
+                  "Practical application 4"
+                ],
+                "relatedTopics": [
+                  "Connected topic 1",
+                  "Related concept 2"
+                ],
+                "wordCount": 1500,
+                "readingTime": 8,
+                "difficultyLevel": "medium",
+                "prerequisites": [
+                  "Required background knowledge"
+                ],
+                "learningObjectives": [
+                  "Understand core concepts thoroughly",
+                  "Apply knowledge to solve problems",
+                  "Connect to real-world applications"
+                ]
+              }
+            ],
+            "generation_errors": []
+          },
+          {
+            "name": "Mathematical Modeling",
+            "description": "Using mathematics to model real situations",
+            "flashcards": [
+              {
+                "cardId": "fc_001",
+                "front": "What is mathematical modeling?",
+                "back": "Using mathematics to model real situations",
+                "explanation": "Mathematical modeling involves expressing relationships using mathematical concepts and language to depict real-world situations.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "mathematical modeling",
+                  "relationships",
+                  "real-world situations"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_002",
+                "front": "What does a mathematical model consist of?",
+                "back": "Set of simplifying assumptions, assumed relationships between variables, resulting representation",
+                "explanation": "A mathematical model includes simplifying assumptions, relationships between variables, and a resulting representation that can be used to generate answers.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "simplifying assumptions",
+                  "relationships",
+                  "variables"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_003",
+                "front": "What is involved in mathematical modeling?",
+                "back": "Formulating a mathematical representation, using math concepts, interpreting results, revising the model",
+                "explanation": "Mathematical modeling includes formulating a representation, using math concepts, interpreting results, and revising the model as needed.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "formulating",
+                  "math concepts",
+                  "interpreting results"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_004",
+                "front": "Why is mathematical modeling important?",
+                "back": "To better understand real-world phenomena, make predictions, answer questions",
+                "explanation": "Mathematical modeling helps in understanding real-world phenomena, making predictions, and answering questions.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "understand",
+                  "predictions",
+                  "real-world"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_005",
+                "front": "What is required for problem-solving in mathematics?",
+                "back": "Knowledge of relevant details, generalizations, mental computation, critical thinking",
+                "explanation": "Problem-solving in math requires knowledge, generalizations, mental computation, and critical thinking skills.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "problem-solving",
+                  "knowledge",
+                  "computation"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_006",
+                "front": "What is the process of problem-solving?",
+                "back": "Identify, define, interpret the problem, computation, decision-making, evaluation",
+                "explanation": "Problem-solving involves identifying, defining, interpreting the problem, computation, decision-making, and evaluation.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "process",
+                  "identify",
+                  "decision-making"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_007",
+                "front": "What is the focus of mathematical modeling?",
+                "back": "Understanding where math is present in the world, applying it productively",
+                "explanation": "Mathematical modeling focuses on identifying where math exists in the world and using it effectively.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "math presence",
+                  "applying math",
+                  "world"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_008",
+                "front": "Why is methodological rigor important in mathematical modeling?",
+                "back": "To ensure complete solutions, refine models, communicate findings clearly",
+                "explanation": "Methodological rigor is crucial in mathematical modeling to guarantee complete solutions, refine models, and communicate findings effectively.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "methodological rigor",
+                  "complete solutions",
+                  "communicate findings"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_009",
+                "front": "What is required for effective problem-solving and modeling?",
+                "back": "Explanation of mathematical thinking, strong conceptual foundations",
+                "explanation": "Effective problem-solving and modeling demand explaining mathematical thinking and developing solid conceptual foundations.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "effective problem-solving",
+                  "mathematical thinking",
+                  "conceptual foundations"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_010",
+                "front": "What are the stages of problem-solving and modeling?",
+                "back": "Identifying, defining, interpreting, computation, decision-making, evaluation",
+                "explanation": "The stages of problem-solving and modeling include identifying, defining, interpreting, computation, decision-making, and evaluation.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "stages",
+                  "computation",
+                  "evaluation"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_011",
+                "front": "How can mathematical models be refined?",
+                "back": "By checking limitations, revising assumptions, refining the solution",
+                "explanation": "Mathematical models can be refined by checking limitations, revising assumptions, and refining the solution.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "refining models",
+                  "limitations",
+                  "revising assumptions"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_012",
+                "front": "What is emphasized in the development of solutions?",
+                "back": "Methodological rigor, iterative process, clear communication",
+                "explanation": "The development of solutions emphasizes methodological rigor, iterative processes, and clear communication.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "solutions development",
+                  "iterative process",
+                  "clear communication"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_013",
+                "front": "What are the assessment objectives for mathematical modeling?",
+                "back": "Recall knowledge, communicate, evaluate solutions, justify procedures, solve problems",
+                "explanation": "Assessment objectives for mathematical modeling include recalling knowledge, communication, evaluation, justification, and problem-solving.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "assessment objectives",
+                  "recall knowledge",
+                  "evaluate solutions"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_014",
+                "front": "What does mathematical modeling begin with?",
+                "back": "Assumption that math is everywhere, challenge to identify and apply it",
+                "explanation": "Mathematical modeling starts with the assumption that math is ubiquitous and presents a challenge to identify and apply it effectively.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "math assumption",
+                  "challenge",
+                  "identify"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              },
+              {
+                "cardId": "fc_015",
+                "front": "Why is mathematical modeling used in problem-solving?",
+                "back": "To better understand real-world phenomena, make predictions, answer questions",
+                "explanation": "Mathematical modeling is employed in problem-solving to enhance understanding of real-world phenomena, make predictions, and answer questions.",
+                "stepBySolution": "",
+                "difficulty": "medium",
+                "keywords": [
+                  "problem-solving",
+                  "understand phenomena",
+                  "make predictions"
+                ],
+                "examples": [],
+                "relatedConcepts": []
+              }
+            ],
+            "quizzes": [
+              {
+                "title": "Quiz: Mathematical Modeling",
+                "questions": [
+                  {
+                    "questionId": "formula_q_001",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_002",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_003",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_004",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_005",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_006",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_007",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_008",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_009",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_010",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_011",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_012",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_013",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_014",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_015",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_016",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_017",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_018",
+                    "questionText": "In a right triangle with legs 3 and 4, what is the hypotenuse?",
+                    "questionType": "mcq",
+                    "options": [
+                      "5",
+                      "7",
+                      "12",
+                      "25",
+                      "√7"
+                    ],
+                    "correctAnswer": "5",
+                    "explanation": "Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "stepBySolution": "Step-by-step: Using a² + b² = c²: 3² + 4² = 9 + 16 = 25, so c = 5",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_019",
+                    "questionText": "What is the derivative of 3x² + 2x?",
+                    "questionType": "mcq",
+                    "options": [
+                      "6x + 2",
+                      "3x + 2",
+                      "6x",
+                      "3x² + 2",
+                      "6x² + 2x"
+                    ],
+                    "correctAnswer": "6x + 2",
+                    "explanation": "d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "stepBySolution": "Step-by-step: d/dx(3x²) = 6x and d/dx(2x) = 2, so derivative is 6x + 2",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  },
+                  {
+                    "questionId": "formula_q_020",
+                    "questionText": "Solve: x² - 5x + 6 = 0",
+                    "questionType": "mcq",
+                    "options": [
+                      "x = 2, 3",
+                      "x = 1, 6",
+                      "x = -2, -3",
+                      "x = 5, 1",
+                      "x = 0, 5"
+                    ],
+                    "correctAnswer": "x = 2, 3",
+                    "explanation": "Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "stepBySolution": "Step-by-step: Factor: (x-2)(x-3) = 0, so x = 2 or x = 3",
+                    "difficultyLevel": "medium",
+                    "points": 2,
+                    "bloomsLevel": "apply",
+                    "timeAllocation": 120
+                  }
+                ]
+              }
+            ],
+            "notes": [
+              {
+                "noteTitle": "Mathematical Modeling - Comprehensive Study Guide",
+                "noteType": "topic_wise",
+                "content": "# Mathematical Modeling\n\n## Introduction\n\nMathematical modeling is the process of using mathematical concepts and language to represent real-world situations. It involves making predictions, answering questions, and gaining a deeper understanding of complex phenomena through mathematical analysis.\n\n## Key Concepts\n\n### Concept 1\nMathematical modeling involves formulating a mathematical representation of a problem derived from a real-world context. It includes simplifying assumptions, assumed relationships between variables, and the resulting representation that can be used to generate answers.\n\n### Important Formulas\n\n- Mathematical modeling formula: A mathematical model is typically represented by a set of equations that describe the relationships between variables in the system.\n\n## Applications\n\nMathematical modeling finds applications in various fields such as physics, engineering, biology, economics, and more. For example, in physics, mathematical models are used to predict the motion of celestial bodies. In economics, models are employed to analyze market trends and make forecasts.\n\n## Summary\n\nMathematical modeling is a powerful tool that allows us to analyze complex systems, make predictions, and solve real-world problems by translating them into mathematical terms.\n",
+                "sections": [
+                  {
+                    "sectionTitle": "Introduction and Overview",
+                    "sectionContent": "Mathematical modeling is the process of using mathematical concepts and language to represent real-world situations. It helps in making predictions, answering questions, and gaining a deeper understanding of complex phenomena.",
+                    "order": 1,
+                    "wordCount": 200,
+                    "keyPoints": [
+                      "Context and importance",
+                      "Learning objectives",
+                      "Prerequisites"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Key Concepts and Definitions",
+                    "sectionContent": "Mathematical modeling involves formulating a mathematical representation of a problem derived from a real-world context. It includes simplifying assumptions, assumed relationships between variables, and the resulting representation that can be used to generate answers.",
+                    "order": 2,
+                    "wordCount": 400,
+                    "keyPoints": [
+                      "Core definitions",
+                      "Important concepts",
+                      "Key terminology"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Detailed Explanations and Examples",
+                    "sectionContent": "Mathematical modeling uses mathematical concepts and techniques to obtain results, interpret the results by referring back to the original problem context, and revise the model if necessary. It requires critical thinking and problem-solving skills.",
+                    "order": 3,
+                    "wordCount": 500,
+                    "keyPoints": [
+                      "Step-by-step explanations",
+                      "Worked examples",
+                      "Problem-solving approaches"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Applications and Real-World Connections",
+                    "sectionContent": "Mathematical modeling finds applications in physics, engineering, biology, economics, and more. It is used to analyze complex systems, predict outcomes, and solve real-world problems.",
+                    "order": 4,
+                    "wordCount": 300,
+                    "keyPoints": [
+                      "Real-world applications",
+                      "Practical examples",
+                      "Cross-topic connections"
+                    ]
+                  },
+                  {
+                    "sectionTitle": "Summary and Key Takeaways",
+                    "sectionContent": "Mathematical modeling is a powerful tool for analyzing complex systems, making predictions, and solving real-world problems. It involves the use of mathematical concepts and techniques to represent and understand real-world phenomena.",
+                    "order": 5,
+                    "wordCount": 200,
+                    "keyPoints": [
+                      "Essential formulas",
+                      "Key concepts to remember",
+                      "Study tips"
+                    ]
+                  }
+                ],
+                "keyPoints": [
+                  "Mathematical modeling involves formulating mathematical representations of real-world problems",
+                  "Applications of mathematical modeling in various fields",
+                  "Importance of mathematical modeling in problem-solving"
+                ],
+                "relatedTopics": [
+                  "Mathematics",
+                  "Applied Mathematics"
+                ],
+                "wordCount": 1600,
+                "readingTime": 8,
+                "difficultyLevel": "medium",
+                "prerequisites": [
+                  "Basic understanding of mathematics",
+                  "Problem-solving skills"
+                ],
+                "learningObjectives": [
+                  "Understand the core concepts of mathematical modeling",
+                  "Apply mathematical modeling techniques to real-world problems",
+                  "Develop critical thinking and problem-solving skills"
+                ]
+              }
+            ],
+            "generation_errors": []
+          }
+        ]
+      }
+    ]
+  },
+  "errors": null
+}

@@ -1,0 +1,102 @@
+{
+  "success": true,
+  "message": "Diagnostic: extracted 7 units and 10 topics",
+  "subject_id": null,
+  "content_summary": null,
+  "processing_stats": {
+    "total_topics": 10,
+    "successful_topics": 0,
+    "failed_topics": 0,
+    "total_flashcards": 0,
+    "total_quiz_questions": 0,
+    "total_notes": 0,
+    "processing_errors": []
+  },
+  "generated_content": {
+    "units": [
+      {
+        "name": "Unit Surds, algebra, functions and probability",
+        "description": "Auto-reconstructed from syllabus: Unit Surds, algebra, functions and probability",
+        "topics": [
+          {
+            "name": "Unit Surds, algebra, functions and probability",
+            "description": "Overview of Unit Surds, algebra, functions and probability"
+          }
+        ]
+      },
+      {
+        "name": "Unit Surds",
+        "description": "Auto-reconstructed from syllabus: Unit Surds",
+        "topics": [
+          {
+            "name": "algebra",
+            "description": "Learn about algebra"
+          },
+          {
+            "name": "functions",
+            "description": "Learn about functions"
+          },
+          {
+            "name": "probability",
+            "description": "Learn about probability"
+          }
+        ]
+      },
+      {
+        "name": "Unit Calculus and further functions",
+        "description": "Auto-reconstructed from syllabus: Unit Calculus and further functions",
+        "topics": [
+          {
+            "name": "Unit Calculus and further functions",
+            "description": "Overview of Unit Calculus and further functions"
+          }
+        ]
+      },
+      {
+        "name": "Unit Calculus",
+        "description": "Auto-reconstructed from syllabus: Unit Calculus",
+        "topics": [
+          {
+            "name": "further functions",
+            "description": "Learn about further functions"
+          }
+        ]
+      },
+      {
+        "name": "Unit Further calculus and introduction to statistics",
+        "description": "Auto-reconstructed from syllabus: Unit Further calculus and introduction to statistics",
+        "topics": [
+          {
+            "name": "Unit Further calculus and introduction to statistics",
+            "description": "Overview of Unit Further calculus and introduction to statistics"
+          }
+        ]
+      },
+      {
+        "name": "Unit Further calculus",
+        "description": "Auto-reconstructed from syllabus: Unit Further calculus",
+        "topics": [
+          {
+            "name": "introduction to statistics",
+            "description": "Learn about introduction to statistics"
+          }
+        ]
+      },
+      {
+        "name": "Unit Further calculus, trigonometry and statistics",
+        "description": "Auto-reconstructed from syllabus: Unit Further calculus, trigonometry and statistics",
+        "topics": [
+          {
+            "name": "trigonometry",
+            "description": "Learn about trigonometry"
+          },
+          {
+            "name": "statistics",
+            "description": "Learn about statistics"
+          }
+        ]
+      }
+    ]
+  },
+  "errors": null
+}

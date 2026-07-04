@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Further calculus, trigonometry and statistics",
+    "description": "Study further calculus, trigonometry and statistics concepts and applications",
+    "topics": [
+      {
+        "name": "how and when subject matter is delivered",
+        "description": "Learn about how and when subject matter is delivered"
+      },
+      {
+        "name": "how, when and why learning experiences are developed, and the context in which",
+        "description": "Learn about how, when and why learning experiences are developed, and the context in which"
+      },
+      {
+        "name": "how opportunities are provided in the course of study for explicit and integrated teaching and",
+        "description": "Learn about how opportunities are provided in the course of study for explicit and integrated teaching and"
+      },
+      {
+        "name": "specific assessment task details",
+        "description": "Learn about specific assessment task details"
+      }
+    ]
+  },
+  {
+    "name": "Surds, a lgebra, functions and probability",
+    "description": "Study surds, a lgebra, functions and probability concepts and applications",
+    "topics": [
+      {
+        "name": "Topic 1: Surds and quadratic functions",
+        "description": "Learn about topic 1: surds and quadratic functions"
+      },
+      {
+        "name": "Topic 2: Binomial expansion and cubic functions",
+        "description": "Learn about topic 2: binomial expansion and cubic functions"
+      },
+      {
+        "name": "Topic 3: Functions and relations",
+        "description": "Learn about topic 3: functions and relations"
+      },
+      {
+        "name": "Topic 4: Trigonometric functions",
+        "description": "Learn about topic 4: trigonometric functions"
+      }
+    ]
+  },
+  {
+    "name": "Surds, algebra, functions and probability",
+    "description": "Study surds, algebra, functions and probability concepts and applications",
+    "topics": [
+      {
+        "name": "Surds and quadratic functions",
+        "description": "Learn about surds and quadratic functions"
+      },
+      {
+        "name": "Understand the concept of a surd as an irrational number represented using a square root or a",
+        "description": "Learn about understand the concept of a surd as an irrational number represented using a square root or a"
+      },
+      {
+        "name": "Simplify square roots of natural numbers which contain perfect square factors,",
+        "description": "Learn about simplify square roots of natural numbers which contain perfect square factors,"
+      },
+      {
+        "name": "g. √45=√9×5=√9√5=3√",
+        "description": "Learn about g. √45=√9×5=√9√5=3√5"
+      }
+    ]
+  },
+  {
+    "name": "Calculus and further functions",
+    "description": "Study calculus and further functions concepts and applications",
+    "topics": [
+      {
+        "name": "Topic 1: Exponentia l functions",
+        "description": "Learn about topic 1: exponentia l functions"
+      },
+      {
+        "name": "Topic 2: Logarithm s and logarithmic function s",
+        "description": "Learn about topic 2: logarithm s and logarithmic function s"
+      },
+      {
+        "name": "Topic 3: Introduction to differential calculus",
+        "description": "Learn about topic 3: introduction to differential calculus"
+      },
+      {
+        "name": "Topic 4: Applications of differential calculus",
+        "description": "Learn about topic 4: applications of differential calculus"
+      }
+    ]
+  }
+]
